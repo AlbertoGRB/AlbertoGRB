@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-label="Alberto Gabriel, Full-stack developer">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C162A"/><stop offset="1" stop-color="#173755"/></linearGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#72BBDE" stroke-opacity=".16"/></pattern></defs>
+<rect width="1000" height="210" rx="22" fill="url(#bg)"/><rect x="677" y="20" width="302" height="170" rx="16" fill="url(#grid)"/>
+<path d="M48 42H89" stroke="#67E8D5" stroke-width="4" stroke-linecap="round"/>
+<g font-family="system-ui,Segoe UI,sans-serif"><text x="105" y="48" fill="#89EDE0" font-size="18" font-weight="650" letter-spacing="2.1">SOFTWARE DEVELOPMENT</text>
+<text x="45" y="115" fill="#F8FAFF" font-size="57" font-weight="750">Alberto Gabriel</text>
+<text x="49" y="158" fill="#D2E6F6" font-size="24">Full-stack developer · APIs · AI automation</text></g>
+<g fill="none" stroke="#79EADC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="m786 82-27 24 27 24m102-48 27 24-27 24m-35-59-30 70"/></g>
+</svg>

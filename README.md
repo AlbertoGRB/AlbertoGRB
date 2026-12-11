@@ -2,7 +2,9 @@
 
 <p><a href="https://site-production-1ce1.up.railway.app/"><img src="./profile/portfolio.svg" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/alberto-gabriel-1b7bb9238/"><img src="./profile/linkedin.svg" alt="LinkedIn" /></a> <a href="https://www.instagram.com/iaexplicadaoficial/"><img src="./profile/ia-explicada.svg" alt="IA Explicada" /></a></p>
 
-**I build web apps, APIs, and AI workflows that cut manual work.** At Clínica Inovassie, I develop internal tools and automate occupational health reporting. I study Information Systems at UEMG, with graduation expected in 2027.
+**Full-stack developer building web apps, APIs, and AI workflows to reduce manual work.** At Clínica Inovassie, I develop internal tools and automate occupational health reporting. I study Information Systems at UEMG (expected 2027).
+
+[Leia em português](./README.pt-BR.md) · [Read the project case studies](./project-notes.md)
 
 ## Core stack
 
@@ -13,42 +15,16 @@ I also work with NestJS, Redis, RabbitMQ, webhooks, LLM APIs, Vitest, GitHub Act
 ## Selected projects
 
 <p><a href="https://github.com/AlbertoGRB/agendei/blob/main/api/test/concurrency.e2e-spec.ts"><img src="./profile/project-agendei.svg" width="390" alt="Agendei: 10 requests for one slot. One booking confirmed. Concurrency test." /></a>
-<a href="https://github.com/AlbertoGRB/encurtai/commit/ae4bfb7a36100b7d3514134f0b895cc52559cf51"><img src="./profile/project-encurtai.svg" width="390" alt="Encurtaí: A disabled link returns 404, even after caching. Playwright test." /></a></p>
+<a href="https://github.com/AlbertoGRB/encurtai/blob/ae4bfb7a36100b7d3514134f0b895cc52559cf51/tests/e2e/links.spec.ts#L44-L62"><img src="./profile/project-encurtai.svg" width="390" alt="Encurtaí: A disabled link returns 404, even after caching. Playwright test." /></a></p>
 
 <p><a href="https://github.com/AlbertoGRB/arara/releases/tag/v0.2.0"><img src="./profile/project-arara.svg" width="390" alt="Arara: Live captions and voice translation for Windows. Release v0.2.0." /></a>
 <a href="https://github.com/AlbertoGRB/TCC---Chatbot-Um-Sistema-de-Atendimento-Automatizado/blob/main/docs/13-testar-agente.md"><img src="./profile/project-amanda.svg" width="390" alt="Amanda: Answers from documents. Hands off to a person. Test guide." /></a></p>
 
-<details>
-<summary>Project notes, source code, and tests</summary>
-
-- **[Agendei](https://github.com/AlbertoGRB/agendei)** · A booking app that prevents overlapping appointments. PostgreSQL enforces the rule: in a test with 10 simultaneous requests for one slot, one succeeds and nine return a conflict.  
-  React · NestJS · PostgreSQL · RabbitMQ · [Concurrency test](https://github.com/AlbertoGRB/agendei/blob/main/api/test/concurrency.e2e-spec.ts)
-- **[Encurtaí](https://github.com/AlbertoGRB/encurtai)** · A link shortener with click analytics. A Playwright test warms the redirect cache, deactivates the link, and checks that the same URL returns 404.  
-  Next.js · TypeScript · PostgreSQL · Redis · [End-to-end tests](https://github.com/AlbertoGRB/encurtai/commit/ae4bfb7a36100b7d3514134f0b895cc52559cf51)
-- **[Arara](https://github.com/AlbertoGRB/arara)** · A Windows conversation tool with live captions and voice translation. Built on [Cicada](https://github.com/wquguru/cicada).  
-  C# · .NET · WPF · [Release v0.2.0](https://github.com/AlbertoGRB/arara/releases/tag/v0.2.0)
-- **[Amanda](https://github.com/AlbertoGRB/TCC---Chatbot-Um-Sistema-de-Atendimento-Automatizado)** · A WhatsApp assistant from my capstone project. It searches source documents before answering and pauses its replies when a person takes over.  
-  n8n · PostgreSQL/pgvector · WhatsApp · [Test guide](https://github.com/AlbertoGRB/TCC---Chatbot-Um-Sistema-de-Atendimento-Automatizado/blob/main/docs/13-testar-agente.md)
-
-</details>
-
 **Also on GitHub:** [Conforma](https://github.com/AlbertoGRB/conforma), a Brazilian tax-document validation MVP with [synthetic test cases](https://github.com/AlbertoGRB/conforma/blob/main/prova-motor/README.md) · [dev-kit](https://github.com/AlbertoGRB/dev-kit), a toolkit for writing specs, testing changes, and reviewing AI-assisted code.
 
-<details>
-<summary>Sobre mim e meus projetos em português</summary>
+## How I work
 
-Desenvolvo sistemas web, APIs e automações com IA para reduzir trabalho manual. Na Clínica Inovassie, desenvolvo ferramentas internas e automatizo relatórios de saúde ocupacional. Curso Sistemas de Informação na UEMG, com previsão de conclusão em 2027.
-
-- **Agendei:** impede reservas duplicadas mesmo quando vários pedidos chegam ao mesmo tempo.
-- **Encurtaí:** encurta links, registra cliques e testa se o redirecionamento para de funcionar quando o link é desativado.
-- **Arara:** aplicativo Windows com legenda e tradução de voz em tempo real, baseado no Cicada.
-- **Amanda:** assistente de WhatsApp do meu TCC que consulta documentos e transfere o atendimento para uma pessoa.
-- **Conforma:** MVP que testa a validação de documentos fiscais com dados sintéticos.
-- **dev-kit:** ferramentas para especificar, testar e revisar alterações feitas com apoio de IA.
-
-Também explico IA para quem não é da área no [IA Explicada](https://www.instagram.com/iaexplicadaoficial/).
-
-</details>
+I start with a spec and acceptance criteria. I use AI to help implement changes and supervise larger tasks, then review the code and check the tests before merging. The [dev-kit](https://github.com/AlbertoGRB/dev-kit) documents that workflow.
 
 ## Demos and activity
 

@@ -9,27 +9,27 @@
 ## Core stack
 
 <p><strong>Front end &amp; mobile</strong><br />
-<img src="./profile/typescript.svg" alt="TypeScript" height="30" /> <img src="./profile/react.svg" alt="React" height="30" /> <img src="./profile/nextjs.svg" alt="Next.js" height="30" /> <img src="./profile/tailwindcss.svg" alt="Tailwind CSS" height="30" /> <img src="./profile/react-native.svg" alt="React Native" height="30" /> <img src="./profile/expo.svg" alt="Expo" height="30" />
+<img src="./profile/icons/typescript.svg" alt="" width="19" height="19" />&nbsp;TypeScript &nbsp;·&nbsp; <img src="./profile/icons/react.svg" alt="" width="19" height="19" />&nbsp;React &nbsp;·&nbsp; <img src="./profile/icons/nextjs.svg" alt="" width="19" height="19" />&nbsp;Next.js &nbsp;·&nbsp; <img src="./profile/icons/tailwindcss.svg" alt="" width="19" height="19" />&nbsp;Tailwind&nbsp;CSS &nbsp;·&nbsp; <img src="./profile/icons/react-native.svg" alt="" width="19" height="19" />&nbsp;React&nbsp;Native &nbsp;·&nbsp; <img src="./profile/icons/expo.svg" alt="" width="19" height="19" />&nbsp;Expo
 </p>
 
 <p><strong>Back end</strong><br />
-<img src="./profile/nodejs.svg" alt="Node.js" height="30" /> <img src="./profile/nestjs.svg" alt="NestJS" height="30" /> <img src="./profile/express.svg" alt="Express" height="30" /> <img src="./profile/rest-apis.svg" alt="REST APIs" height="30" />
+<img src="./profile/icons/nodejs.svg" alt="" width="19" height="19" />&nbsp;Node.js &nbsp;·&nbsp; <img src="./profile/icons/nestjs.svg" alt="" width="19" height="19" />&nbsp;NestJS &nbsp;·&nbsp; <img src="./profile/icons/express.svg" alt="" width="19" height="19" />&nbsp;Express &nbsp;·&nbsp; <img src="./profile/icons/rest-apis.svg" alt="" width="19" height="19" />&nbsp;REST&nbsp;APIs
 </p>
 
 <p><strong>Databases &amp; messaging</strong><br />
-<img src="./profile/postgresql.svg" alt="PostgreSQL" height="30" /> <img src="./profile/supabase.svg" alt="Supabase" height="30" /> <img src="./profile/prisma.svg" alt="Prisma" height="30" /> <img src="./profile/redis.svg" alt="Redis" height="30" /> <img src="./profile/rabbitmq.svg" alt="RabbitMQ" height="30" />
+<img src="./profile/icons/postgresql.svg" alt="" width="19" height="19" />&nbsp;PostgreSQL &nbsp;·&nbsp; <img src="./profile/icons/prisma.svg" alt="" width="19" height="19" />&nbsp;Prisma &nbsp;·&nbsp; <img src="./profile/icons/redis.svg" alt="" width="19" height="19" />&nbsp;Redis &nbsp;·&nbsp; <img src="./profile/icons/rabbitmq.svg" alt="" width="19" height="19" />&nbsp;RabbitMQ
 </p>
 
 <p><strong>AI &amp; automation</strong><br />
-<img src="./profile/n8n.svg" alt="n8n" height="30" /> <img src="./profile/webhooks.svg" alt="Webhooks" height="30" /> <img src="./profile/llm-apis.svg" alt="LLM APIs" height="30" />
+<img src="./profile/icons/n8n.svg" alt="" width="19" height="19" />&nbsp;n8n &nbsp;·&nbsp; <img src="./profile/icons/webhooks.svg" alt="" width="19" height="19" />&nbsp;Webhooks &nbsp;·&nbsp; <img src="./profile/icons/llm-apis.svg" alt="" width="19" height="19" />&nbsp;LLM&nbsp;APIs
 </p>
 
 <p><strong>Testing &amp; delivery</strong><br />
-<img src="./profile/playwright.svg" alt="Playwright" height="30" /> <img src="./profile/vitest.svg" alt="Vitest" height="30" /> <img src="./profile/docker.svg" alt="Docker" height="30" /> <img src="./profile/github-actions.svg" alt="GitHub Actions" height="30" />
+<img src="./profile/icons/playwright.svg" alt="" width="19" height="19" />&nbsp;Playwright &nbsp;·&nbsp; <img src="./profile/icons/vitest.svg" alt="" width="19" height="19" />&nbsp;Vitest &nbsp;·&nbsp; <img src="./profile/icons/docker.svg" alt="" width="19" height="19" />&nbsp;Docker &nbsp;·&nbsp; <img src="./profile/icons/github-actions.svg" alt="" width="19" height="19" />&nbsp;GitHub&nbsp;Actions
 </p>
 
 <p><strong>Desktop (Windows)</strong><br />
-<img src="./profile/csharp.svg" alt="C#" height="30" /> <img src="./profile/dotnet.svg" alt=".NET" height="30" /> <img src="./profile/wpf.svg" alt="WPF" height="30" />
+<img src="./profile/icons/csharp.svg" alt="" width="19" height="19" />&nbsp;C# &nbsp;·&nbsp; <img src="./profile/icons/dotnet.svg" alt="" width="19" height="19" />&nbsp;.NET &nbsp;·&nbsp; <img src="./profile/icons/wpf.svg" alt="" width="19" height="19" />&nbsp;WPF
 </p>
 
 ## Selected projects

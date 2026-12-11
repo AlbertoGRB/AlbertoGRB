@@ -1,34 +1,39 @@
 ![Alberto Gabriel | Full-stack developer · APIs · AI automation](./profile-banner.svg)
 
-[**Portfolio**](https://site-production-1ce1.up.railway.app/) · [**LinkedIn**](https://www.linkedin.com/in/alberto-gabriel-1b7bb9238/) · [**Instagram: IA Explicada**](https://www.instagram.com/iaexplicadaoficial/)
+[**Portfolio**](https://site-production-1ce1.up.railway.app/) · [**LinkedIn**](https://www.linkedin.com/in/alberto-gabriel-1b7bb9238/) · [**IA Explicada**](https://www.instagram.com/iaexplicadaoficial/)
 
-I build web apps, APIs, and AI automations. My recent work includes captioning and translating calls, preventing duplicate bookings, adding analytics to a link shortener, and helping WhatsApp users find answers or reach a person. I'm studying Information Systems at UEMG, with graduation expected in 2027.
+**I build web apps, APIs, and AI workflows that cut manual work.** At Clínica Inovassie, I develop internal tools and automate occupational health reporting. I study Information Systems at UEMG, with graduation expected in 2027.
 
-I also explain AI to people outside tech, in Portuguese, on Instagram at [@iaexplicadaoficial](https://www.instagram.com/iaexplicadaoficial/).
+**Web:** TypeScript · React · Next.js  
+**APIs and data:** Node.js · NestJS · PostgreSQL · Redis · RabbitMQ  
+**Automation and AI:** n8n · webhooks · LLM APIs  
+**Testing and CI:** Playwright · Vitest · GitHub Actions · Docker
 
-## Selected work
+## Selected projects
 
-**[Arara](https://github.com/AlbertoGRB/arara)** · Conversation copilot for Windows: Portuguese captions for any call, suggested answers drawn only from the user's own notes, and speech translated into voice inside the call. Built on Cicada.
+- **[Agendei](https://github.com/AlbertoGRB/agendei)** · A booking app that prevents overlapping appointments. PostgreSQL enforces the rule: in a test with 10 simultaneous requests for one slot, one succeeds and nine return a conflict.  
+  React · NestJS · PostgreSQL · RabbitMQ · [Concurrency test](https://github.com/AlbertoGRB/agendei/blob/main/api/test/concurrency.e2e-spec.ts)
+- **[Encurtaí](https://github.com/AlbertoGRB/encurtai)** · A link shortener with click analytics. A Playwright test warms the redirect cache, deactivates the link, and checks that the same URL returns 404.  
+  Next.js · TypeScript · PostgreSQL · Redis · [End-to-end tests](https://github.com/AlbertoGRB/encurtai/commit/ae4bfb7a36100b7d3514134f0b895cc52559cf51)
+- **[Arara](https://github.com/AlbertoGRB/arara)** · A Windows conversation tool with live captions and voice translation. Built on [Cicada](https://github.com/wquguru/cicada).  
+  C# · .NET · WPF · [Release v0.2.0](https://github.com/AlbertoGRB/arara/releases/tag/v0.2.0)
+- **[Amanda](https://github.com/AlbertoGRB/TCC---Chatbot-Um-Sistema-de-Atendimento-Automatizado)** · A WhatsApp assistant from my capstone project. It searches source documents before answering and pauses its replies when a person takes over.  
+  n8n · PostgreSQL/pgvector · WhatsApp · [Test guide](https://github.com/AlbertoGRB/TCC---Chatbot-Um-Sistema-de-Atendimento-Automatizado/blob/main/docs/13-testar-agente.md)
 
-**[Agendei](https://github.com/AlbertoGRB/agendei)** · Booking app with a PostgreSQL constraint that prevents overlapping appointments. The repository includes an end-to-end test for concurrent booking requests.  
-
-**[Encurtaí](https://github.com/AlbertoGRB/encurtai)** · Link shortener with click analytics. It falls back to PostgreSQL if Redis is unavailable and records analytics after the redirect.
-
-**[Amanda](https://github.com/AlbertoGRB/TCC---Chatbot-Um-Sistema-de-Atendimento-Automatizado)** · WhatsApp support assistant built for my university capstone. It looks up information before answering and hands off to a person when needed.
-
-**[dev-kit](https://github.com/AlbertoGRB/dev-kit)** · Toolkit for planning, testing, and reviewing changes with Claude Code. It includes a workflow that puts human review before implementation and merge.
-
-### Core tools
-
-**Frontend:** React · Next.js  
-**Backend and data:** TypeScript · Node.js · NestJS · PostgreSQL · Redis  
-**AI and automation:** Python · n8n · LangChain · pgvector
+**Also on GitHub:** [Conforma](https://github.com/AlbertoGRB/conforma), a Brazilian tax-document validation MVP with [synthetic test cases](https://github.com/AlbertoGRB/conforma/blob/main/prova-motor/README.md) · [dev-kit](https://github.com/AlbertoGRB/dev-kit), a toolkit for writing specs, testing changes, and reviewing AI-assisted code.
 
 <details>
-<summary>Sobre mim em português</summary>
+<summary>Sobre mim e meus projetos em português</summary>
 
-Desenvolvo aplicações web, APIs e automações com IA. Curso Sistemas de Informação na UEMG, com conclusão prevista para 2027. Os projetos acima mostram como trabalho com legenda e tradução de chamadas, agendamentos, análise de cliques e atendimento pelo WhatsApp.
+Desenvolvo sistemas web, APIs e automações com IA para reduzir trabalho manual. Na Clínica Inovassie, desenvolvo ferramentas internas e automatizo relatórios de saúde ocupacional. Curso Sistemas de Informação na UEMG, com previsão de conclusão em 2027.
 
-No Instagram, explico IA para quem não é da área: [@iaexplicadaoficial](https://www.instagram.com/iaexplicadaoficial/).
+- **Agendei:** impede reservas duplicadas mesmo quando vários pedidos chegam ao mesmo tempo.
+- **Encurtaí:** encurta links, registra cliques e testa se o redirecionamento para de funcionar quando o link é desativado.
+- **Arara:** aplicativo Windows com legenda e tradução de voz em tempo real, baseado no Cicada.
+- **Amanda:** assistente de WhatsApp do meu TCC que consulta documentos e transfere o atendimento para uma pessoa.
+- **Conforma:** MVP que testa a validação de documentos fiscais com dados sintéticos.
+- **dev-kit:** ferramentas para especificar, testar e revisar alterações feitas com apoio de IA.
+
+Também explico IA para quem não é da área no [IA Explicada](https://www.instagram.com/iaexplicadaoficial/).
 
 </details>

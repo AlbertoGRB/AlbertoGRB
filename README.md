@@ -8,9 +8,29 @@
 
 ## Core stack
 
-<p><img src="./profile/typescript.svg" alt="TypeScript" /> <img src="./profile/react.svg" alt="React" /> <img src="./profile/nextjs.svg" alt="Next.js" /> <img src="./profile/nodejs.svg" alt="Node.js" /> <img src="./profile/postgresql.svg" alt="PostgreSQL" /> <img src="./profile/n8n.svg" alt="n8n" /> <img src="./profile/playwright.svg" alt="Playwright" /></p>
+<p><strong>Front end &amp; mobile</strong><br />
+<img src="./profile/typescript.svg" alt="TypeScript" height="30" /> <img src="./profile/react.svg" alt="React" height="30" /> <img src="./profile/nextjs.svg" alt="Next.js" height="30" /> <img src="./profile/tailwindcss.svg" alt="Tailwind CSS" height="30" /> <img src="./profile/react-native.svg" alt="React Native" height="30" /> <img src="./profile/expo.svg" alt="Expo" height="30" />
+</p>
 
-I also work with NestJS, Redis, RabbitMQ, webhooks, LLM APIs, Vitest, GitHub Actions, and Docker.
+<p><strong>Back end</strong><br />
+<img src="./profile/nodejs.svg" alt="Node.js" height="30" /> <img src="./profile/nestjs.svg" alt="NestJS" height="30" /> <img src="./profile/express.svg" alt="Express" height="30" /> <img src="./profile/rest-apis.svg" alt="REST APIs" height="30" />
+</p>
+
+<p><strong>Databases &amp; messaging</strong><br />
+<img src="./profile/postgresql.svg" alt="PostgreSQL" height="30" /> <img src="./profile/supabase.svg" alt="Supabase" height="30" /> <img src="./profile/prisma.svg" alt="Prisma" height="30" /> <img src="./profile/redis.svg" alt="Redis" height="30" /> <img src="./profile/rabbitmq.svg" alt="RabbitMQ" height="30" />
+</p>
+
+<p><strong>AI &amp; automation</strong><br />
+<img src="./profile/n8n.svg" alt="n8n" height="30" /> <img src="./profile/webhooks.svg" alt="Webhooks" height="30" /> <img src="./profile/llm-apis.svg" alt="LLM APIs" height="30" />
+</p>
+
+<p><strong>Testing &amp; delivery</strong><br />
+<img src="./profile/playwright.svg" alt="Playwright" height="30" /> <img src="./profile/vitest.svg" alt="Vitest" height="30" /> <img src="./profile/docker.svg" alt="Docker" height="30" /> <img src="./profile/github-actions.svg" alt="GitHub Actions" height="30" />
+</p>
+
+<p><strong>Desktop (Windows)</strong><br />
+<img src="./profile/csharp.svg" alt="C#" height="30" /> <img src="./profile/dotnet.svg" alt=".NET" height="30" /> <img src="./profile/wpf.svg" alt="WPF" height="30" />
+</p>
 
 ## Selected projects
 

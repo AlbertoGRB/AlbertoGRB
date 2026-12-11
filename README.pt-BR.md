@@ -6,7 +6,31 @@ Desenvolvo sistemas web, APIs e automações com IA para reduzir trabalho manual
 
 [Portfólio](https://site-production-1ce1.up.railway.app/) · [LinkedIn](https://www.linkedin.com/in/alberto-gabriel-1b7bb9238/) · [IA Explicada](https://www.instagram.com/iaexplicadaoficial/)
 
-**Stack principal:** React, Next.js, TypeScript, Node.js, PostgreSQL, n8n e Playwright. Também trabalho com NestJS, Redis, RabbitMQ, webhooks, APIs de modelos de linguagem, Vitest, GitHub Actions e Docker.
+## Stack técnica
+
+<p><strong>Front-end e mobile</strong><br />
+<img src="./profile/typescript.svg" alt="TypeScript" height="30" /> <img src="./profile/react.svg" alt="React" height="30" /> <img src="./profile/nextjs.svg" alt="Next.js" height="30" /> <img src="./profile/tailwindcss.svg" alt="Tailwind CSS" height="30" /> <img src="./profile/react-native.svg" alt="React Native" height="30" /> <img src="./profile/expo.svg" alt="Expo" height="30" />
+</p>
+
+<p><strong>Back-end</strong><br />
+<img src="./profile/nodejs.svg" alt="Node.js" height="30" /> <img src="./profile/nestjs.svg" alt="NestJS" height="30" /> <img src="./profile/express.svg" alt="Express" height="30" /> <img src="./profile/rest-apis.svg" alt="REST APIs" height="30" />
+</p>
+
+<p><strong>Dados e mensageria</strong><br />
+<img src="./profile/postgresql.svg" alt="PostgreSQL" height="30" /> <img src="./profile/supabase.svg" alt="Supabase" height="30" /> <img src="./profile/prisma.svg" alt="Prisma" height="30" /> <img src="./profile/redis.svg" alt="Redis" height="30" /> <img src="./profile/rabbitmq.svg" alt="RabbitMQ" height="30" />
+</p>
+
+<p><strong>IA e automação</strong><br />
+<img src="./profile/n8n.svg" alt="n8n" height="30" /> <img src="./profile/webhooks.svg" alt="Webhooks" height="30" /> <img src="./profile/llm-apis.svg" alt="LLM APIs" height="30" />
+</p>
+
+<p><strong>Testes e entrega</strong><br />
+<img src="./profile/playwright.svg" alt="Playwright" height="30" /> <img src="./profile/vitest.svg" alt="Vitest" height="30" /> <img src="./profile/docker.svg" alt="Docker" height="30" /> <img src="./profile/github-actions.svg" alt="GitHub Actions" height="30" />
+</p>
+
+<p><strong>Desktop (Windows)</strong><br />
+<img src="./profile/csharp.svg" alt="C#" height="30" /> <img src="./profile/dotnet.svg" alt=".NET" height="30" /> <img src="./profile/wpf.svg" alt="WPF" height="30" />
+</p>
 
 **Como eu trabalho:** começo pela especificação e pelos critérios de aceite. Uso IA como apoio na implementação, supervisiono tarefas maiores e reviso o código e os testes antes de integrar. O [dev-kit](https://github.com/AlbertoGRB/dev-kit) documenta esse fluxo.
 

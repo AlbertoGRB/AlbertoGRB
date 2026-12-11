@@ -4,7 +4,9 @@
 
 **Full-stack developer building web apps, APIs, and AI workflows to reduce manual work.** At Clínica Inovassie, I develop internal tools and automate occupational health reporting. I study Information Systems at UEMG (expected 2027).
 
-[Leia em português](./README.pt-BR.md) · [Read the project case studies](./project-notes.md)
+[Leia em português](./README.pt-BR.md) · [Case studies](./project-notes.md)
+
+[Stack](#core-stack) · [Projects](#selected-projects) · [Demos](#demos-and-activity)
 
 ## Core stack
 
@@ -42,11 +44,23 @@
 
 **Also on GitHub:** [Conforma](https://github.com/AlbertoGRB/conforma), a Brazilian tax-document validation MVP with [synthetic test cases](https://github.com/AlbertoGRB/conforma/blob/main/prova-motor/README.md) · [dev-kit](https://github.com/AlbertoGRB/dev-kit), a toolkit for writing specs, testing changes, and reviewing AI-assisted code.
 
+### Featured test: Agendei
+
+[![Agendei concurrency test: 10 requests for the same slot, 1 booking confirmed and 9 conflicts.](./profile/agendei-result-en.svg)](https://github.com/AlbertoGRB/agendei/blob/main/api/test/concurrency.e2e-spec.ts)
+
+In an end-to-end test, **one of 10 simultaneous requests** booked the slot. PostgreSQL enforced the overlap rule.
+
+[Watch the booking demo (GIF)](https://github.com/AlbertoGRB/agendei/blob/cb0d3c43105d1946e09ad0867894f9f886e60e90/docs/demo.gif) · [Read the database decision](https://github.com/AlbertoGRB/agendei/blob/main/docs/adr/0002-conflito-de-horario-no-banco.md) · [Open the test](https://github.com/AlbertoGRB/agendei/blob/main/api/test/concurrency.e2e-spec.ts)
+
 ## How I work
+
+![Specify, implement, test and review, merge.](./profile/workflow-en.svg)
 
 I start with a spec and acceptance criteria. I use AI to help implement changes and supervise larger tasks, then review the code and check the tests before merging. The [dev-kit](https://github.com/AlbertoGRB/dev-kit) documents that workflow.
 
 ## Demos and activity
+
+**Agendei:** [watch a booking from selecting a time to confirmation](https://github.com/AlbertoGRB/agendei/blob/cb0d3c43105d1946e09ad0867894f9f886e60e90/docs/demo.gif).
 
 <details>
 <summary>Watch Arara in action (GIF)</summary>

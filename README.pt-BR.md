@@ -2,6 +2,8 @@
 
 [← Perfil do GitHub](https://github.com/AlbertoGRB) · [Case studies in English](./project-notes.md)
 
+[Stack](#stack-técnica) · [Estudos de caso](#estudos-de-caso) · [Outros projetos](#outros-projetos)
+
 Desenvolvo sistemas web, APIs e automações com IA para reduzir trabalho manual e conectar ferramentas. Na Clínica Inovassie, desenvolvo ferramentas internas e automatizo relatórios de saúde ocupacional. Curso Sistemas de Informação na UEMG, com previsão de conclusão em 2027.
 
 [Portfólio](https://site-production-1ce1.up.railway.app/) · [LinkedIn](https://www.linkedin.com/in/alberto-gabriel-1b7bb9238/) · [IA Explicada](https://www.instagram.com/iaexplicadaoficial/)
@@ -32,13 +34,19 @@ Desenvolvo sistemas web, APIs e automações com IA para reduzir trabalho manual
 <img src="./profile/icons/csharp.svg" alt="" width="19" height="19" />&nbsp;C# &nbsp;·&nbsp; <img src="./profile/icons/dotnet.svg" alt="" width="19" height="19" />&nbsp;.NET &nbsp;·&nbsp; <img src="./profile/icons/wpf.svg" alt="" width="19" height="19" />&nbsp;WPF
 </p>
 
-**Como eu trabalho:** começo pela especificação e pelos critérios de aceite. Uso IA como apoio na implementação, supervisiono tarefas maiores e reviso o código e os testes antes de integrar. O [dev-kit](https://github.com/AlbertoGRB/dev-kit) documenta esse fluxo.
+## Como eu trabalho
+
+![Especificar, implementar, testar e revisar, integrar.](./profile/workflow-pt.svg)
+
+Começo pela especificação e pelos critérios de aceite. Uso IA como apoio na implementação, supervisiono tarefas maiores e reviso o código e os testes antes de integrar. O [dev-kit](https://github.com/AlbertoGRB/dev-kit) documenta esse fluxo.
 
 ## Estudos de caso
 
 [Agendei](#agendei) · [Encurtaí](#encurtaí) · [Arara](#arara) · [Amanda](#amanda)
 
 ### Agendei
+
+[![Teste de concorrência do Agendei: dez pedidos para o mesmo horário, uma reserva confirmada e nove conflitos.](./profile/agendei-result-pt.svg)](https://github.com/AlbertoGRB/agendei/blob/main/api/test/concurrency.e2e-spec.ts)
 
 **Como evitar reservas duplicadas quando os pedidos chegam juntos?** Duas requisições podem encontrar o mesmo horário livre antes que qualquer uma grave a reserva. Consultar a disponibilidade na tela ou na API não resolve essa corrida.
 

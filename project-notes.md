@@ -22,9 +22,9 @@ React · NestJS · PostgreSQL · RabbitMQ
 
 **How do you make a disabled link stop redirecting, even after it has been cached?** Keeping active redirects in Redis is useful, but a stale redirect can outlive a change in the dashboard.
 
-The dashboard deactivation and the public URL are checked together. The Playwright regression creates a short URL, calls it once to warm the cache, disables it in the dashboard, then calls the same URL again.
+When a link is disabled, the app updates PostgreSQL and evicts that link’s Redis entry instead of waiting for it to expire. The [design decision](https://github.com/AlbertoGRB/encurtai/blob/main/docs/adr/0002-cache-do-redirecionamento.md) explains why the project uses Redis rather than caching redirects at the edge.
 
-**Evidence:** The test checks for HTTP 302 before deactivation and HTTP 404 afterward. It uses a prepared test session; it does not test the live GitHub sign-in flow.
+**Evidence:** The [integration test](https://github.com/AlbertoGRB/encurtai/blob/ae4bfb7a36100b7d3514134f0b895cc52559cf51/tests/integration/redis.test.ts#L20-L42) verifies that Redis held the destination before eviction and that the redirect lookup returns no result afterward. Playwright disables the link in the dashboard and checks the same public URL for 302 before and 404 afterward. It uses a prepared test session, so it doesn’t cover live GitHub sign-in.
 
 Next.js · TypeScript · PostgreSQL · Redis · Playwright
 

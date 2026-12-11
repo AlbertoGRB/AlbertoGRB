@@ -30,9 +30,9 @@ React · NestJS · PostgreSQL · RabbitMQ
 
 **Como garantir que um link desativado pare de redirecionar mesmo após entrar no cache?** O Redis agiliza os redirecionamentos de links ativos, mas uma entrada antiga no cache pode continuar valendo após uma alteração no painel.
 
-O teste com Playwright aquece o cache com um primeiro acesso, desativa o link pelo painel e faz um novo pedido para o mesmo endereço.
+Ao desativar um link, a aplicação grava o novo estado no PostgreSQL e remove a entrada no Redis, em vez de esperar o cache expirar. O [registro da decisão](https://github.com/AlbertoGRB/encurtai/blob/main/docs/adr/0002-cache-do-redirecionamento.md) explica por que o projeto preferiu Redis ao cache de borda.
 
-**Evidência:** HTTP 302 antes de desativar e HTTP 404 depois. O teste usa uma sessão preparada e não testa o login real do GitHub.
+**Evidência:** o [teste de integração](https://github.com/AlbertoGRB/encurtai/blob/ae4bfb7a36100b7d3514134f0b895cc52559cf51/tests/integration/redis.test.ts#L20-L42) confere que o destino está no Redis antes da invalidação e que o link não é mais encontrado depois. O Playwright desativa o link pelo painel e verifica HTTP 302 antes e 404 depois no mesmo endereço. Ele usa uma sessão de teste preparada; não cobre o login real do GitHub.
 
 Next.js · TypeScript · PostgreSQL · Redis · Playwright
 
